@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-26",
+ "stand": "2026-11-27",
  "clips": {
   "13E15vK5UX1qYo57QdMBnFNq6YO-3f4m4": {
    "name": "schulterdruecken-maschine",
@@ -144,6 +144,15 @@
    "kb": 122,
    "w": 480,
    "h": 560
+  },
+  "1VD4de298ZiToxyF9X31jolrkelfRF2QQ": {
+   "name": "military-press",
+   "url": "https://starkinbewegung.github.io/uebungs-clips/clips/military-press.mp4",
+   "poster": "https://starkinbewegung.github.io/uebungs-clips/clips/military-press.jpg",
+   "sek": 2.67,
+   "kb": 158,
+   "w": 480,
+   "h": 854
   }
  }
 }
